@@ -113,4 +113,6 @@ const simpleVersionList = [
     {"format": 75, "min": "1.21.11", "max": "1.21.11"},
     {"format": 84, "min": "26.1", "max": "26.1.2"},
     {"format": 88, "min": "26.2", "max": "26.2"},
+    {"format": 97, "min": "26.3", "max": "26.3"},
+    {"format": 104, "min": "26.4", "max": "26.4"},
 ];
