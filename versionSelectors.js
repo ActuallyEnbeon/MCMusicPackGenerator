@@ -22,9 +22,10 @@ function populateVersionInputs() {
     maxVersionInput.onchange();
 }
 
-function areFormatsEqual(format1, format2) {
-    return format1 == format2;
-    // There used to be more complicated logic here...
+function addMaxValueToFormatInputs() {
+    var maximumFormatVersion = simpleVersionList.at(-1)["format"];
+    minFormatInput.max = maximumFormatVersion;
+    maxFormatInput.max = maximumFormatVersion;
 }
 
 function getFormatFromVersion(version) {
@@ -37,7 +38,7 @@ function getFormatFromVersion(version) {
 
 // if getMax is true, gets max version in range -- if false, gets min version in range
 function getVersionFromFormat(format, getMax) {
-    let obj = simpleVersionList.find((e) => areFormatsEqual(e["format"], format));
+    let obj = simpleVersionList.find((e) => e["format"] == format);
     if (obj == undefined) {
         throw new Error("Could not find game versions for pack format " + format);
     }

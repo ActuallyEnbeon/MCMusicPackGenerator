@@ -413,5 +413,6 @@ packUploadInput.value = "";
 trackList.innerHTML = "";
 disableTrackInputs();
 
-// Populate version inputs
+// Prepare version and format inputs
 populateVersionInputs();
+addMaxValueToFormatInputs();
