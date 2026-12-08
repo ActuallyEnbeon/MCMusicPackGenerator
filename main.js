@@ -419,6 +419,11 @@ disableTrackInputs();
 populateVersionInputs();
 addMaxValueToFormatInputs();
 
+// Error out unless all dependencies loaded correctly
+if (!deps_loaded) {
+    throw new Error("Dependencies failed to load correctly. Please enable JavaScript and unblock cloudflare.com.")
+}
+
 // Unhide elements that require JS (and hide No-JS warning)
 for (const element of jsRequiredElements) {
     element.classList.remove("hidden");

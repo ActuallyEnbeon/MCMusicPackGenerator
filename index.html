@@ -4,9 +4,10 @@
     <title>Unnamed - MC Music Pack Generator</title>
     <link rel="shortcut icon" href="./favicon.ico">
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/1.3.8/FileSaver.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/musicmetadata/2.0.2/musicmetadata.min.js"></script>
+    <script>deps_loaded = true;</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" onerror="deps_loaded = false;"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/1.3.8/FileSaver.js" onerror="deps_loaded = false;"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/musicmetadata/2.0.2/musicmetadata.min.js" onerror="deps_loaded = false;"></script>
     <script src="packGenerator.js" defer></script>
     <script src="packReader.js" defer></script>
     <script src="versionSelectors.js" defer></script>
@@ -23,7 +24,7 @@
     <h1>MC Music Pack Generator</h1>
     <span id="by_me">by Enbeon</span>
 </div>
-<h2 id="nojs_warning">JavaScript is required to use this website.</h2>
+<h2 id="nojs_warning">JavaScript is required to use this website. Please enable JavaScript and allow scripts from cloudflare.com.</h2>
 <div id="top_buttons" class="js_required hidden">
     <label for="import_pack">Import pack (.ZIP)</label>
     <input type="file" id="import_pack" accept=".zip"></button>
