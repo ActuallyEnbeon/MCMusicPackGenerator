@@ -23,22 +23,25 @@
     <h1>MC Music Pack Generator</h1>
     <span id="by_me">by Enbeon</span>
 </div>
-<label for="import_pack">Import pack (.ZIP)</label>
-<input type="file" id="import_pack" accept=".zip"></button>
-<button id="export_pack">Export current pack</button>
-<input type="checkbox" id="advanced_mode">
-<label for="advanced_mode">Advanced mode</label>
-<span class="superscript cursor_help" title=
-"Advanced mode allows you to:
-- Change the weight (likelihood) of tracks playing per-event
-- Add custom sound events
-- Precisely control the pack format range">(?)</span>
-<button id="dark_mode_toggle">Dark mode</button>
+<h2 id="nojs_warning">JavaScript is required to use this website.</h2>
+<div id="top_buttons" class="js_required hidden">
+    <label for="import_pack">Import pack (.ZIP)</label>
+    <input type="file" id="import_pack" accept=".zip"></button>
+    <button id="export_pack">Export current pack</button>
+    <input type="checkbox" id="advanced_mode">
+    <label for="advanced_mode">Advanced mode</label>
+    <span class="superscript cursor_help" title=
+    "Advanced mode allows you to:
+    - Change the weight (likelihood) of tracks playing per-event
+    - Add custom sound events
+    - Precisely control the pack format range">(?)</span>
+    <button id="dark_mode_toggle">Dark mode</button>
+    <br><br>
+    <label for="tracks_upload">Upload music tracks (.OGG Vorbis)</label>
+    <input type="file" id="tracks_upload" accept=".ogg" multiple="true">
+</div>
 <br><br>
-<label for="tracks_upload">Upload music tracks (.OGG Vorbis)</label>
-<input type="file" id="tracks_upload" accept=".ogg" multiple="true">
-<br><br>
-<div id="options">
+<div id="options" class="js_required hidden">
     <div id="tracks">
         <select id="track_select" size="30"></select>
         <div id="track_options_box">

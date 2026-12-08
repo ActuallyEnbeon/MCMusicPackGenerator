@@ -1,4 +1,6 @@
 // -- Constants --
+const jsRequiredElements = document.getElementsByClassName("js_required");
+
 const packUploadInput = document.getElementById("import_pack");
 
 const advancedModeToggle = document.getElementById("advanced_mode");
@@ -416,3 +418,9 @@ disableTrackInputs();
 // Prepare version and format inputs
 populateVersionInputs();
 addMaxValueToFormatInputs();
+
+// Unhide elements that require JS (and hide No-JS warning)
+for (const element of jsRequiredElements) {
+    element.classList.remove("hidden");
+}
+document.getElementById("nojs_warning").classList.add("hidden");
